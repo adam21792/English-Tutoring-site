@@ -1,0 +1,78 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #243047;
+  line-height: 1.6;
+  background: #f5f8fc;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+}
+
+nav a {
+  margin-left: 18px;
+  text-decoration: none;
+  color: #243047;
+}
+
+section {
+  padding: 65px 10%;
+}
+
+.hero {
+  text-align: center;
+  background: #e5efff;
+  padding: 100px 10%;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #2458a6;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.lesson {
+  background: white;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #243047;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav a {
+    margin: 0 6px;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}
